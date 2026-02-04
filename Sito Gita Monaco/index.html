@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Monaco"/></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="mate-realta.html">Matematica</a></li>
+          <li><a href="tourguide.html">Tour Guide</a></li>
+          <li><a href="memories.html">Memories</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="img/monaco.jpg" alt="Panorama di Monaco di Baviera"/>
+        <div class="hero-content">
+          <h1>Monaco di Baviera</h1>
+          <p>Viaggio di Istruzione 2026 • Gruppo 2</p>
+          <p class="subtitle">Matematica · Storia · Lingua Inglese · TPSIT</p>
+        </div>
+      </section>
+
+      <div class="content-section">
+        <h2>Introduzione al Progetto</h2>
+        <p>Questo sito è il risultato del nostro lavoro di gruppo per il viaggio di istruzione a Monaco di Baviera e dintorni. Abbiamo integrato tutte le discipline studiate durante l'anno: matematica con applicazioni reali, storia con cronologie dettagliate, lingua inglese con guide pratiche, e TPSIT per lo sviluppo del sito stesso.</p>
+        <p>La struttura è divisa in fasi: pre-viaggio per contenuti teorici, post-viaggio per emozioni. Ogni sezione è ricca di nozioni, schemi e dettagli per un'esperienza immersiva.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Itinerario del Viaggio – 5 Temi</h2>
+        <p>Il nostro percorso copre 5 giornate tematiche:</p>
+        <table style="width:100%; border-collapse:collapse; margin:2rem 0; border:1px solid #c9a96e;">
+          <thead>
+            <tr style="background:#0a0f1a; color:#c9a96e;">
+              <th style="padding:1rem; border:1px solid #c9a96e;">Tema</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Destinazione</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Luoghi principali</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Focus disciplinare</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Tema 1</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Salisburgo</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Fortezza Hohensalzburg, Casa di Mozart, centro storico</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Musica e storia austriaca</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Tema 2</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Monaco centro</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Marienplatz, Frauenkirche, Viktualienmarkt, Englisher Garten</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Cuore bavarese e tradizioni</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Tema 3</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Dachau</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Memoriale del campo di concentramento</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Memoria storica e riflessione</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Tema 4</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Augusta (Augsburg)</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Fuggerei, Cattedrale, Rathausplatz</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Storia economica e sociale</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Tema 5</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Neuschwanstein + Monaco</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Castello di Neuschwanstein, lago Alpsee, ritorno a Monaco</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Fiaba e architettura romantica</td>
+            </tr>
+          </tbody>
+        </table>
+        <img src="img/monaco.jpg" alt="Panorama Monaco" style="max-width:100%; height:auto; border-radius:12px; margin:2rem auto; display:block;">
+      </div>
+
+      <div class="content-section">
+        <h2>Obiettivi Educativi</h2>
+        <p>Il progetto vuole sviluppare:</p>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>Spirito critico e innovazione</li>
+          <li>Collegamenti tra teoria e realtà</li>
+          <li>Competenze linguistiche pratiche</li>
+          <li>Crescita emotiva e sociale</li>
+          <li>Produzione di un ricordo digitale per l'istituto</li>
+        </ul>
+      </div>
+
+    </main>
+
+    <footer>
+      © 2026 Gruppo 2 – Viaggio Scolastico a Monaco di Baviera
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 100);
+    });
+  </script>
+</body>
+</html>

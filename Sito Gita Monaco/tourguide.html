@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Monaco"/></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="mate-realta.html">Matematica</a></li>
+          <li><a href="tourguide.html" class="active">Tour Guide</a></li>
+          <li><a href="memories.html">Memories</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="img/monaco.jpg" alt="Guida Monaco"/>
+        <div class="hero-content">
+          <h1>Tour Guide</h1>
+        </div>
+      </section>
+
+      <div class="content-section">
+        <h2>Saluti e Conversazioni Base</h2>
+        <table style="width:100%; border-collapse:collapse; margin:2rem 0; border:1px solid #c9a96e;">
+          <thead>
+            <tr style="background:#0a0f1a; color:#c9a96e;">
+              <th style="padding:1rem; border:1px solid #c9a96e;">Inglese</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Tedesco</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Italiano</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Hello</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Hallo</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Ciao</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Good morning</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Guten Morgen</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Buongiorno</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Thank you</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Danke</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Grazie</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Please</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Bitte</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Per favore</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Excuse me</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Entschuldigung</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Mi scusi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="content-section">
+        <h2>Ordinare Cibo e Bevande</h2>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>A beer, please - Ein Bier, bitte - Una birra, per favore</li>
+          <li>A pretzel - Eine Brezel - Un pretzel</li>
+          <li>The menu, please - Die Speisekarte, bitte - Il menu, per favore</li>
+          <li>Bill please - Die Rechnung, bitte - Il conto, per favore</li>
+          <li>Water - Wasser - Acqua</li>
+          <li>Coffee - Kaffee - Caffè</li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <h2>Chiedere Indicazioni</h2>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>Where is Marienplatz? - Wo ist die Marienplatz? - Dov'è la Marienplatz?</li>
+          <li>How to get to the castle? - Wie komme ich zum Schloss? - Come arrivo al castello?</li>
+          <li>Where is the English Garden? - Wo ist der Englische Garten? - Dov'è il Giardino Inglese?</li>
+          <li>How far is Dachau? - Wie weit ist Dachau? - Quanto dista Dachau?</li>
+          <li>Is this the way to the station? - Ist das der Weg zum Bahnhof? - È questa la strada per la stazione?</li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <h2>Frasi per Visite</h2>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>What time does the museum open? - Wann öffnet das Museum? - A che ora apre il museo?</li>
+          <li>Is there a guided tour? - Gibt es eine Führung? - C'è una visita guidata?</li>
+          <li>A ticket for the castle - Eine Karte für das Schloss - Un biglietto per il castello</li>
+          <li>Where is the toilet? - Wo ist die Toilette? - Dov'è il bagno?</li>
+        </ul>
+        <button onclick="translateText()" style="margin-top:2rem; padding:1rem 2rem; background:#c9a96e; color:#0b0e17; border:none; cursor:pointer; border-radius:8px; font-size:1rem; font-weight:bold;">
+          Traduci in Tedesco
+        </button>
+        <p id="translatable" style="margin-top:1.5rem; font-style:italic; font-size:1.2rem;">
+          Enjoy your stay in Munich!
+        </p>
+      </div>
+
+    </main>
+
+    <footer>
+      © 2026 Gruppo 2 – Viaggio Scolastico a Monaco di Baviera
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 100);
+    });
+
+    function translateText() {
+      document.getElementById('translatable').innerText = 'Genießen Sie Ihren Aufenthalt in München!';
+    }
+  </script>
+</body>
+</html>

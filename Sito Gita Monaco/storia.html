@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Monaco"/></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html" class="active">Storia</a></li>
+          <li><a href="mate-realta.html">Matematica</a></li>
+          <li><a href="tourguide.html">Tour Guide</a></li>
+          <li><a href="memories.html">Memories</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="img/marienplatz.jpg" alt="Marienplatz Monaco"/>
+        <div class="hero-content">
+          <h1>La Storia</h1>
+        </div>
+      </section>
+
+      <div class="content-section">
+        <h2>Origini e Medioevo (1158–1500)</h2>
+        <p>Fondata nel 1158 da Enrico il Leone come ponte commerciale sull'Isar. Il nome "München" deriva da "bei den Mönchen" (presso i monaci). Nel 1255 residenza dei Wittelsbach. Nel 1328 concesse privilegi imperiali. Nel XIV secolo mura e Frauenkirche (1468–1488, torri 99 m). Popolazione ~13.000 nel 1500.</p>
+        <img src="img/monaco.jpg" alt="Monaco Medioevo" style="max-width:100%; height:auto; border-radius:12px; margin:2rem auto; display:block;">
+      </div>
+
+      <div class="content-section">
+        <h2>Età Moderna (1500–1806)</h2>
+        <p>Centro Controriforma, gesuiti fondano università. Occupata dagli svedesi (1632). Nel 1806 capitale Regno di Baviera con Napoleone. Ludwig I (1825–1848) crea "Atene sull'Isar": Glyptothek, Propyläen, Ruhmeshalle. Oktoberfest dal 1810.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>XX Secolo (1900–1945)</h2>
+        <p>1919: Repubblica dei Consigli. 1920: nascita NSDAP. 1923: Putsch della Birreria. WWII: 71 bombardamenti, 6.000 morti civili, 40% edifici distrutti. Ricostruzione post-1945 fedele allo stile originale.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Monaco Oggi</h2>
+        <p>1.5 milioni abitanti, PIL pro capite tra i più alti d'Europa. Hub BMW, Siemens, Allianz. 80 musei, Pinakotheken, Deutsches Museum. Oktoberfest: 6–7M visitatori/anno. Englisher Garten: 375 ha. Reinheitsgebot (1516) ancora in vigore per birra.</p>
+      </div>
+
+    </main>
+
+    <footer>
+      © 2026 Gruppo 2 – Viaggio Scolastico a Monaco di Baviera
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 100);
+    });
+  </script>
+</body>
+</html>

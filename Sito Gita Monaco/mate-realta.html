@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Monaco"/></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="mate-realta.html" class="active">Matematica</a></li>
+          <li><a href="tourguide.html">Tour Guide</a></li>
+          <li><a href="memories.html">Memories</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="img/monaco.jpg" alt="Monaco Architettura"/>
+        <div class="hero-content">
+          <h1>Mate-Realta'</h1>
+        </div>
+      </section>
+
+      <div class="content-section">
+        <h2>Trigonometria nelle Architetture</h2>
+        <p>Frauenkirche (99 m): da 100 m, θ = arctan(99/100) ≈ 44.7°. tan(θ) = opp/adj. Sin(θ) ≈ 0.7 per ombre e proiezioni.</p>
+        <p>Neues Rathaus: angoli 45°–60° per stabilità gotica. Forza verticale = peso × cos(θ).</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Goniometria e Proporzioni</h2>
+        <p>Neuschwanstein: sezione aurea φ = (1+√5)/2 ≈ 1.618 in torri e finestre. Triangoli equilateri 60° per simmetria.</p>
+        <p>Englischer Garten: curve paraboliche ponti y = ax² + bx + c per flusso acqua.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Esponenziali e Logaritmi</h2>
+        <p>Popolazione: 829.000 (1950) → 1.5M (2020), N(t) = N₀ × e^(kt), k ≈ 0.008.</p>
+        <p>Musica: scala cromatica logaritmica, f = 440 × 2^(n/12) Hz per semitoni.</p>
+        <canvas id="mathGraph" width="500" height="250" style="display:block; margin:2rem auto; background:#0a0f1a; border:1px solid #c9a96e;"></canvas>
+      </div>
+
+      <div class="content-section">
+        <h2>Applicazioni Reali</h2>
+        <p>BMW: aerodinamica F = ½ρv²CdA, ottimizzazione matematica.</p>
+        <p>Oktoberfest: statistica per 6M visitatori, medie giornaliere ~300.000, varianza per logistica.</p>
+      </div>
+
+    </main>
+
+    <footer>
+      © 2026 Gruppo 2 – Viaggio Scolastico a Monaco di Baviera
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 100);
+    });
+
+    const ctx = document.getElementById('mathGraph').getContext('2d');
+    ctx.strokeStyle = '#c9a96e';
+    ctx.beginPath();
+    for (let x = 0; x < 500; x++) {
+      const y = 125 + 100 * Math.sin(x * Math.PI / 50);
+      ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  </script>
+</body>
+</html>

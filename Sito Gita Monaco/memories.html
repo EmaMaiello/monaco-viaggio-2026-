@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Monaco"/></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="mate-realta.html">Matematica</a></li>
+          <li><a href="tourguide.html">Tour Guide</a></li>
+          <li><a href="memories.html" class="active">Memories</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="img/monaco.jpg" alt="Ricordi Monaco"/>
+        <div class="hero-content">
+          <h1>Memories</h1>
+        </div>
+      </section>
+
+      <div class="content-section">
+        <h2>Il Cuore del Viaggio</h2>
+        <p>Il viaggio scolastico non è solo studio, ma emozioni che rimangono per sempre. Questa sezione raccoglierà momenti, amicizie e riflessioni post-viaggio.</p>
+        <p>Nozioni generali: i viaggi rafforzano tolleranza, cooperazione, resilienza e curiosità culturale.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Emozioni Attese per Ogni Giorno</h2>
+        <table style="width:100%; border-collapse:collapse; margin:2rem 0; border:1px solid #c9a96e;">
+          <thead>
+            <tr style="background:#0a0f1a; color:#c9a96e;">
+              <th style="padding:1rem; border:1px solid #c9a96e;">Giorno</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Luogo</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Emozione attesa</th>
+              <th style="padding:1rem; border:1px solid #c9a96e;">Motivazione</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">1</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Salisburgo</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Gioia, ispirazione</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Musica Mozart, bellezza alpina</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">2</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Monaco</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Euforia, senso di comunità</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Oktoberfest, mercati vivaci</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">3</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Dachau</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Commozione, riflessione</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Memoria storica profonda</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">4</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Augusta</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Curiosità, empatia</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Fuggerei, storia sociale</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem; border:1px solid #c9a96e;">5</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Neuschwanstein</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Meraviglia, sogno</td>
+              <td style="padding:1rem; border:1px solid #c9a96e;">Castello fiabesco</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="content-section">
+        <h2>Amicizie e Momenti Speciali</h2>
+        <p>Esempi di legami che nasceranno:</p>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>Brindisi collettivi all'Oktoberfest con birra e canti</li>
+          <li>Coro improvvisato sulle note di Mozart a Salisburgo</li>
+          <li>Silenzio e abbracci di gruppo a Dachau</li>
+          <li>Discussioni profonde sulla Fuggerei ad Augusta</li>
+          <li>Foto epiche e stupore condiviso a Neuschwanstein</li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <h2>Crescita Personale</h2>
+        <p>Il viaggio sviluppa:</p>
+        <ul style="list-style-type:disc; padding-left:2.5rem; margin:1.5rem 0;">
+          <li>Indipendenza e adattabilità</li>
+          <li>Empatia e tolleranza culturale</li>
+          <li>Cooperazione di gruppo</li>
+          <li>Capacità di riflessione storica</li>
+          <li>Memoria emotiva duratura</li>
+        </ul>
+        <p>Post-viaggio aggiungeremo foto, video e testi personali per un ricordo digitale completo.</p>
+      </div>
+
+    </main>
+
+    <footer>
+      © 2026 Gruppo 2 – Viaggio Scolastico a Monaco di Baviera
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+      document.querySelector('.hamburger').classList.toggle('active');
+    }
+
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 100);
+    });
+  </script>
+</body>
+</html>
